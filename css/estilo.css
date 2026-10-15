@@ -1,7 +1,3 @@
-/* a {}
-.logo {}
-#id {} */
-
 :root {
     --cor-primaria: red;
 }
@@ -37,9 +33,6 @@ img {
     justify-content: center;
 }
 
-/* .logo img {
-} */
-
 nav {
     width: 100%;
 }
@@ -51,7 +44,7 @@ nav ul {
 }
 
 nav li a:hover {
-    color: red;
+    color: var(--cor-primaria);
 }
 
 nav li {
@@ -71,10 +64,6 @@ nav li ul li {
     width: 100px;
     background-color: #fff;
     padding: 5px;
-    /* padding-left: 5px;
-    padding-right: 5px;
-    padding-top: 5px;
-    padding-bottom: 5px; */
 }
 
 .banner img:hover {
@@ -82,7 +71,6 @@ nav li ul li {
 }
 
 .section-article {
-    /* background-color: #ddd; */
     padding: 10px;
 }
 
@@ -105,7 +93,7 @@ nav li ul li {
 }
 
 .section-news div p {
-    color: red;
+    color: var(--cor-primaria);
     font-size: 20px;
 }
 
@@ -135,7 +123,6 @@ aside {
 table {
     border-collapse: collapse;
     text-align: center;
-    align-items: center;
 }
 
 table,
@@ -150,7 +137,6 @@ table thead {
     background-color: #ddd;
 }
 
-
 select,
 textarea,
 fieldset {
@@ -164,7 +150,7 @@ fieldset {
     padding: 30px;
 }
 
-#contato h1 {
+#contato h2 {
     text-align: center;
 }
 
@@ -178,36 +164,26 @@ input[type="password"] {
 
 input[type="radio"] {
     margin: 0 10px 1em 0;
-    padding: 10px;
-
 }
 
-input[type="submit"] {
+input[type="submit"],
+input[type="reset"] {
     background-color: #027c66;
     color: #fff;
     border: none;
     padding: 15px 30px;
-    text-align: center;
-    text-decoration: none;
     font-size: 16px;
+    cursor: pointer;
 }
 
 input[type="reset"] {
     background-color: gray;
-    color: #fff;
-    border: none;
-    padding: 15px 30px;
-    text-align: center;
-    text-decoration: none;
-    font-size: 16px;
 }
 
 input[type="submit"]:hover,
 input[type="submit"]:focus {
     background-color: #2ea58f;
-    cursor: pointer;
 }
-
 
 footer {
     background-color: rgba(0, 110, 255, 0.866);
